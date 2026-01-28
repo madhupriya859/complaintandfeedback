@@ -5,8 +5,9 @@
   "main": "app.js",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite frontend",
+    "server": "node backend/server.js",
+    "start": "node backend/server.js"
   },
   "devDependencies": {
     "vite": "^7.3.1"
